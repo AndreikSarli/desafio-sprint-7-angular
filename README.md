@@ -16,6 +16,14 @@ Os dados são fornecidos pela API do projeto acadêmico. Não se trata de um sis
 
 Angular 20, TypeScript, RxJS, Bootstrap 5, CSS, Node.js e Express.
 
+## Destaques técnicos
+
+- Integração HTTP com `HttpClient`: autenticação demonstrativa e consulta de veículos pela API Express.
+- Busca por VIN com `FormControl`, `debounceTime`, `distinctUntilChanged`, `map` e `filter`.
+- Navegação, estado compartilhado do menu e interface responsiva.
+
+Este é um projeto acadêmico do Ford Enter. Os dados e a autenticação são demonstrativos; não representam telemetria real nem segurança de produção. A revisão de portfólio não incluiu uma nova execução dos testes ou da integração.
+
 ## Estrutura
 
 - `api_ford/`: API em Node.js e Express.
